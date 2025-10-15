@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            width: 400px;
+            background-color: orangered;
+            height: 400px;
+            position: fixed;
+            margin: 100px;
+            margin-left: 500px;
+        }
+        .child1{
+            background-color: yellowgreen;
+            height: 100px;
+            width: 100px;
+            border-radius: 50px;
+            margin-left: 150px;
+            position: relative;
+            margin-top: 130px;
+            animation-name: moon;
+            animation-duration: 4s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+        }
+        .child2{
+            background-color: yellow;
+            height: 100px;
+            width: 100px;
+            border-radius: 50px;
+            margin-left: 150px;
+            position: absolute;
+            margin-top: -100px;
+        }
+        @keyframes moon{
+          0%{
+            top: 20px;
+            left: 20px;
+          }
+          25%{
+            top: 0px;
+            left: 0px;
+          }
+          75%{
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+          }
+          100%{
+
+          }
+        }
+        .head{
+            animation-name: texts;
+            animation-duration: 3s;
+            position: relative;
+            animation-duration: 14s;
+            animation-iteration-count: infinite;
+            /* margin-left: 1000px; */
+
+          }
+          @keyframes texts {
+            0% {
+                left: 0%;
+            }
+
+            50% {
+                left: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="head"></div>
+    <div class="parent">
+        <div class="child1"></div>
+        <div class="child2"></div>
+    </div>
+</body>
+</html>
